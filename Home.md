@@ -178,6 +178,48 @@ Nos respondera un String con el ID del Index
 ```
 
 
+# Eliminar elementos de un Index
+
+Con este método podremos eliminar elementos de un index sin necesidad de recrearlo 
+
+Indicamos Matriz, Index, Coleccion y Data Store
+
+```js
+
+    let r = dbDeleteInsert( 0, 2, 'carrito' )
+
+
+```
+
+Nos respondera un String con el ID del Index
+
+```js
+{
+  id: 2,
+  matrixID: 0,
+  deleted: true,
+  data: [
+    '{"id":"2","timestamp":"asas","nombre":"as","descripcion":"assas","codigo":"assa","foto":"assas","precio":"asas","stock":"assa"}',
+    '{"id":"3","timestamp":"asas","nombre":"as","descripcion":"assas","codigo":"assa","foto":"assas","precio":"asas","stock":"assa"}',
+    '{"id":"4","timestamp":"asas","nombre":"as","descripcion":"assas","codigo":"assa","foto":"assas","precio":"asas","stock":"assa"}',
+    '{"id":"5","timestamp":"asas","nombre":"as","descripcion":"assas","codigo":"assa","foto":"assas","precio":"asas","stock":"assa"}',
+    '{"id":"6","timestamp":"asas","nombre":"as","descripcion":"assas","codigo":"assa","foto":"assas","precio":"asas","stock":"assa"}',
+    '{"id":"7","timestamp":"asas","nombre":"as","descripcion":"assas","codigo":"assa","foto":"assas","precio":"asas","stock":"assa"}',
+    '{"id":"8","timestamp":"asas","nombre":"as","descripcion":"assas","codigo":"assa","foto":"assas","precio":"asas","stock":"assa"}'
+  ]
+}
+```
+En el caso de que falle devolverá lo siguiente
+
+```js
+
+ { 
+    id: 2, 
+    matrixID: 0, 
+    deleted: false 
+ }
+
+```
 
 # Eliminar Indice
 
