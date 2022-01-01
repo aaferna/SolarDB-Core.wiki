@@ -234,6 +234,49 @@ En el caso de que falle devolverá lo siguiente
 
 Nos respondera el valor 1 para la eliminacion correcta
 
+
+# Actualizar el Index Modificando Inserts
+
+Con este metodo borramos todo el contenidos del Insert e ingresamos un nuevo valor
+
+Especificamos el JSON a Agregar, ID de Insert, Colleccion y Datastore
+
+```js
+
+    let r = dbFlushInsert(
+                {
+                    "id": "1", 
+                    "timestamp": "a", 
+                    "nombre": "as", 
+                    "descripcion": "assas", 
+                    "codigo": "assa", 
+                    "foto": "assas", 
+                    "precio": "asas",
+                    "stock": "assa"
+                },
+                2, 
+                'carrito'
+            )
+
+```
+
+Nos respondera el valor ingresado con el ID afectado:
+
+```js
+    {
+        id: 2,
+        data: {
+            id: '1',
+            timestamp: 'a',
+            nombre: 'as',
+            descripcion: 'assas',
+            codigo: 'assa',
+            foto: 'assas',
+            precio: 'asas',
+            stock: 'assa'
+        }
+    }
+```
 # Manejador de Errores
 
 En los casos que se mal indique un Index, Store o Coleccion nos encontraremos con el siguiente error
